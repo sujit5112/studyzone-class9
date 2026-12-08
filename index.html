@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>StudyZone | CBSE Class 9</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263d;--text:#eef4ff;--muted:#a8b6cc;--line:#263750;--accent:#7c9cff;--mint:#69e0c0;--yellow:#ffd479}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b2c4d 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+a{color:#a9c1ff}button,input{font:inherit}.wrap{max-width:1120px;margin:auto;padding:22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0 26px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.25rem}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--mint));display:grid;place-items:center;color:#07101e;font-weight:900}
+.pill{border:1px solid #365078;color:#c9d8ff;padding:6px 11px;border-radius:99px;font-size:.78rem}
+.hero{padding:32px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(120deg,#192943,#111b2d 70%);display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:center}
+.eyebrow{color:var(--mint);font-size:.8rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;margin:12px 0}p{color:var(--muted);margin:8px 0}
+.hero-art{min-height:170px;border-radius:22px;background:linear-gradient(135deg,#253e66,#1a2c48);display:grid;place-items:center;font-size:4rem}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#0d1728;border:1px solid var(--line);padding:10px 14px;border-radius:14px;color:var(--muted);font-size:.85rem}.stat strong{display:block;color:var(--text);font-size:1.05rem}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 14px}.section-head h2{margin:0;font-size:1.35rem}
+.search{width:min(100%,340px);padding:12px 14px;border:1px solid var(--line);background:#0e192a;color:var(--text);border-radius:13px;outline:none}.search:focus{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.subject{border:1px solid var(--line);background:var(--panel);border-radius:19px;padding:18px;text-align:left;color:var(--text);cursor:pointer;transition:.18s}.subject:hover{transform:translateY(-3px);border-color:#6686c9;background:var(--panel2)}.subject .ico{font-size:1.7rem}.cover{display:block;width:100%;height:210px;object-fit:contain;background:#eef2f8;border-radius:12px;padding:7px;margin-bottom:10px}.math-covers{display:grid;grid-template-columns:1fr 1fr;gap:7px}.math-covers .cover{height:210px;min-width:0}.subject h3{margin:9px 0 3px}.subject small{color:var(--muted)}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:20px;margin-top:18px}.hidden{display:none!important}
+.btn{border:0;border-radius:12px;padding:11px 15px;background:var(--accent);color:#07101e;font-weight:750;cursor:pointer}.btn.secondary{background:#223653;color:var(--text);border:1px solid #3b5275}.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.chapter{padding:14px;border:1px solid var(--line);border-radius:14px;margin-top:10px;display:flex;justify-content:space-between;gap:12px;align-items:center}.chapter b{display:block}.tag{font-size:.72rem;color:var(--yellow);border:1px solid #67552f;padding:3px 8px;border-radius:30px}
+.notice{background:#302a1c;border:1px solid #69562d;color:#ffe4a8;border-radius:14px;padding:13px 15px;font-size:.9rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tab{background:#1b2a42;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:10px;cursor:pointer}.tab.active{background:#dbe5ff;color:#14213a}
+.progressbar{height:9px;background:#26364f;border-radius:20px;overflow:hidden;margin:10px 0}.progressbar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--mint));width:0}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:23px}.hero-art{min-height:100px}.grid{grid-template-columns:repeat(2,1fr)}.section-head{align-items:stretch;flex-direction:column}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.wrap{padding:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand"><div class="logo">S</div>StudyZone</div><span class="pill">CBSE · CLASS IX · 2026–27</span></header>
+<section class="hero">
+ <div><div class="eyebrow">Your study space</div><h1>Learn clearly.<br>Grow confidently.</h1><p>One organised place for Class 9 subjects, chapter resources, practice and progress.</p>
+ <div class="stats"><div class="stat"><strong>6</strong>Subjects</div><div class="stat"><strong>Free</strong>No AI credits</div><div class="stat"><strong>On-device</strong>Progress saved</div></div></div>
+ <div class="hero-art" aria-hidden="true">CLASS IX</div>
+</section>
+<div class="section-head"><div><div class="eyebrow">Choose a subject</div><h2>Explore your subjects</h2></div><input id="search" class="search" placeholder="Search a subject or resource…" aria-label="Search subjects"></div>
+<div class="grid" id="subjects">
+ <button class="subject" data-subject="Mathematics"><div class="math-covers"><img class="cover" src="https://www.bookhaat.com/cdn/shop/files/WhatsAppImage2026-04-27at17.06.14.jpg?v=1778671719&width=1946" alt="Ganita Manjari Class 9 Mathematics Part 1 cover"><img class="cover" src="https://kivaroza.in/books/9357292365.webp" alt="Ganita Manjari Class 9 Mathematics Part 2 cover"></div><h3>Mathematics</h3><small>Ganita Manjari · Part I + Part II</small></button>
+ <button class="subject" data-subject="Science"><img class="cover" src="https://booksandyou.in/cdn/shop/files/NCERTEXPLORATIONGRADE9SCIENCE_page-0001.webp?v=1780582439" alt="Exploration Class 9 Science cover"><h3>Science</h3><small>Exploration</small></button>
+ <button class="subject" data-subject="Social Science"><img class="cover" src="https://c.ndtvimg.com/2026-09/b6or4i0o_ncert-class-9-textbook-highlights-mughal-brutality-against-sikh-gurus_625x300_30_September_26.jpg" alt="Understanding Society India and Beyond Class 9 Part 1 cover"><h3>Social Science</h3><small>Understanding Society · Part I &amp; II</small></button>
+ <button class="subject" data-subject="English"><img class="cover" src="https://anandbooks.co.in/cdn/shop/files/WhatsApp_Image_2026-04-09_at_2.39.54_PM.jpg?v=1775725968&width=500" alt="Kaveri Class 9 English cover"><h3>English</h3><small>Kaveri</small></button>
+ <button class="subject" data-subject="Hindi"><img class="cover" src="https://academicbag.in/cdn/shop/files/HindiClass9.webp?v=1777263710" alt="Ganga Class 9 Hindi cover"><h3>Hindi</h3><small>Ganga</small></button>
+ <button class="subject" data-subject="Sanskrit"><img class="cover" src="https://booksfy.in/cdn/shop/files/WhatsAppImage2026-07-10at2.03.27PM_2_345x345%402x.jpg?v=1783673938" alt="Iravati Class 9 Sanskrit R3 cover"><h3>Sanskrit</h3><small>Iravati · R3</small></button>
+</div>
+
+<section id="subjectPanel" class="panel hidden">
+ <div class="row" style="justify-content:space-between"><div><div class="eyebrow">Selected subject</div><h2 id="subjectTitle" style="margin:4px 0">Subject</h2></div><button class="btn secondary" id="back">← All subjects</button></div>
+ <div class="notice" style="margin-top:14px"><b>Chapter list is being checked against the official 2026–27 curriculum.</b><br>To avoid putting an old or incorrect chapter here, this starter version does not invent chapter names or numbers. Verified chapters can be added to the data file after matching your school's prescribed book.</div>
+ <div class="tabs"><button class="tab active" data-tab="chapters">Chapters</button><button class="tab" data-tab="notes">Notes</button><button class="tab" data-tab="mcq">MCQ tests</button><button class="tab" data-tab="papers">Sample papers</button></div>
+ <div id="tabContent"><p>Verified chapter resources will appear here.</p></div>
+</section>
+
+<section class="panel">
+ <div class="eyebrow">Your learning</div><h2 style="margin:4px 0">Progress tracker</h2><p>Mark a verified chapter as completed to track your study progress on this device.</p>
+ <div class="row" style="justify-content:space-between"><b id="progressText">0 chapters completed</b><span id="progressPercent">0%</span></div><div class="progressbar"><span id="progressFill"></span></div>
+ <small style="color:var(--muted)">Progress is stored only in this browser. It does not sync between devices.</small>
+</section>
+<section class="panel">
+ <div class="eyebrow">Official references</div><h2 style="margin:4px 0">Check the latest syllabus</h2>
+ <p>Use official sources for the 2026–27 curriculum and textbook catalogue.</p>
+ <div class="row" style="margin-top:14px"><a class="btn" href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener">CBSE curriculum ↗</a><a class="btn secondary" href="https://www.ncert.nic.in/list-publication.php?ln=en" target="_blank" rel="noopener">NCERT publications ↗</a><a class="btn secondary" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">NCERT textbooks ↗</a></div>
+</section>
+<footer>StudyZone is an independent student project and is not affiliated with CBSE or NCERT. Always follow the textbook and subject level prescribed by your school.</footer>
+</div>
+<script>
+const subjectButtons=[...document.querySelectorAll('.subject')];
+const panel=document.getElementById('subjectPanel');
+const title=document.getElementById('subjectTitle');
+const content=document.getElementById('tabContent');
+let currentSubject='';
+let currentTab='chapters';
+const completed=JSON.parse(localStorage.getItem('studyzone_completed')||'[]');
+function updateProgress(){
+ const total=completed.length;
+ document.getElementById('progressText').textContent=`${total} verified chapter${total===1?'':'s'} completed`;
+ document.getElementById('progressPercent').textContent=total? 'In progress':'0%';
+ document.getElementById('progressFill').style.width=total?'100%':'0%';
+}
+function renderTab(){
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===currentTab));
+ if(currentTab==='chapters') content.innerHTML=currentSubject==='Mathematics'
+ ? '<div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="chapter"><div><b>Ganita Manjari — Part I</b><small>Separate chapter list and resources</small></div><span class="tag">2026–27</span></div><div class="chapter"><div><b>Ganita Manjari — Part II</b><small>Separate chapter list and resources</small></div><span class="tag">2026–27</span></div></div><p style="margin-top:12px">Both parts are included as separate books. Verified chapter titles will be added under the correct part.</p>'
+ : '<p>Verified chapter titles will be listed here after checking the official CBSE syllabus and the matching NCERT 2026–27 book.</p>';
+ if(currentTab==='notes') content.innerHTML='<p>Chapter-wise notes will be added only after the corresponding chapter is verified.</p>';
+ if(currentTab==='mcq') content.innerHTML='<p>Practice quizzes will be linked to verified chapters, so questions do not get attached to the wrong chapter.</p>';
+ if(currentTab==='papers') content.innerHTML='<p>Sample papers and practice sets will be added here when prepared for the correct 2026–27 syllabus.</p>';
+}
+subjectButtons.forEach(btn=>btn.addEventListener('click',()=>{
+ currentSubject=btn.dataset.subject;title.textContent=currentSubject;currentTab='chapters';panel.classList.remove('hidden');renderTab();panel.scrollIntoView({behavior:'smooth',block:'start'});
+}));
+document.getElementById('back').addEventListener('click',()=>panel.classList.add('hidden'));
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{currentTab=btn.dataset.tab;renderTab()}));
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase();
+ subjectButtons.forEach(b=>b.classList.toggle('hidden',!b.innerText.toLowerCase().includes(q)));
+});
+updateProgress();
+</script>
+</body></html>
